@@ -251,3 +251,5 @@ a{color:inherit}
   .stage{padding:60px 12px 24px}
   .hang{height:min(560px,68vh)}
 }
+/* إظهار الصورة كاملة بدون قص (للصور الطويلة والعريضة) */
+.art img,.poster img,.ci .th img{object-fit:contain;background:var(--mist)}
